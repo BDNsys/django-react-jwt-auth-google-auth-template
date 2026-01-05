@@ -1,0 +1,40 @@
+[project]
+name = "django-react-jwt-auth-google-auth-template"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "ruff>=0.14.10",
+]
+
+[tool.ruff]
+line-length = 88
+target-version = "py311"
+exclude = [
+    "migrations",
+    "venv",
+    ".venv",
+    "static",
+    "media",
+]
+
+[tool.ruff.lint]
+select = [
+    "E",   # pycodestyle errors
+    "F",   # pyflakes
+    "W",   # pycodestyle warnings
+    "I",   # isort (import sorting)
+    "DJ",  # django-specific rules
+]
+ignore = [
+    "DJ001", # Allow null=True on CharField/TextField if you want
+]
+
+[tool.ruff.lint.isort]
+known-first-party = ["django-react-jwt-auth-google-auth-template"]
+
+
+[tool.ruff.format]
+quote-style = "double"
+indent-style = "space"
